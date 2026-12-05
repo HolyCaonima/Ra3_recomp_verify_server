@@ -1,11 +1,11 @@
 {
-  "schema": 1,
-  "enabled": true,
-  "message": "目前暫停進入遊戲，請稍後重試。",
-  "versions": {
-    "0.1.0": {
-      "enabled": false,
-      "message": "此版本暫停進入遊戲，請重新驗證。"
+  "enabled" : true,
+  "message" : "目前暫停進入遊戲，請稍後重試。",
+  "schema" : 1,
+  "versions" : {
+    "0.1.0" : {
+      "enabled" : true,
+      "message" : "此版本暫停進入遊戲，請重新驗證。"
     }
   }
 }
