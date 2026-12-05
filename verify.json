@@ -4,8 +4,8 @@
   "message": "目前暫停進入遊戲，請稍後重試。",
   "versions": {
     "0.1.0": {
-      "enabled": false,
-      "message": "此版本暫停進入遊戲，請重新驗證。"
+      "enabled": true,
+      "message": "此版本已停止開放，請更新至新版。"
     }
   }
 }
