@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "1.12",
+  "size": 7312732708,
+  "sha256": "28a23710354b1218ca93c1e5cb79d6cf461f900289364f72c2d1c25fd51284de",
+  "parts": [
+    {
+      "url": "https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/download/resources-1.12-28a23710/RA3-1.12.data.part001",
+      "size": 1992294400,
+      "sha256": "9a8a3c37be867bf38199cb22e6b70a19cf5fbe604bf01d4921f12fb8411315d7"
+    },
+    {
+      "url": "https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/download/resources-1.12-28a23710/RA3-1.12.data.part002",
+      "size": 1992294400,
+      "sha256": "f473539bf7e97df48c14965965be45d379fcecde5b240cf4aa598be76cc9ef22"
+    },
+    {
+      "url": "https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/download/resources-1.12-28a23710/RA3-1.12.data.part003",
+      "size": 1992294400,
+      "sha256": "c1766118c4dbdc68f28a6abdd58254b0bfe5743705ea5b0345778dd892cf2c96"
+    },
+    {
+      "url": "https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/download/resources-1.12-28a23710/RA3-1.12.data.part004",
+      "size": 1335849508,
+      "sha256": "b85174e3eba3e1712ca5b13b7743594ee0db57f663f0ef0fc94b5c5e1f063514"
+    }
+  ]
+}
