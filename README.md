@@ -51,16 +51,15 @@ Shipping 包启动/返回启动器时联网验证，验证期间 Play 灰色。�
 
 ## 游戏资源下载
 
-移动端启动器缺资源时提供“线上下载安装 / 从本机安装”。在线安装读取
-[`resources/1.12.json`](resources/1.12.json)，自动下载并合并 [1.12 Release 的四个附件](https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/tag/resources-1.12-28a23710)。
-每段和整个包都检查 SHA-256；失败或取消保留已验证分段，重试继续下载。
-安装后可选择保留或删除 `.data` 文件。本地模式仍可选择已经取得的完整 `.data`。
+Android 和 iPad 启动器通过[在线清单](resources/1.12.json)下载 RA3 1.12 完整资源。支持 XZ 的启动器优先获取[新版资源包](https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/tag/resources-1.12-xz-zh-cn-1)，含英语、繁体中文和简体中文。首次启动默认繁体中文，已有选择会保留。
 
-原游戏资源版本 `1.12` 与 Recomp 版本 `0.1.0` 独立。资源下载不改变 `verify.json` 的准入结果。
-本轮下载包为 7,312,732,708 字节（约 7.3 GB），展开约 9.4 GB，请预留安装空间。
-完整包 SHA-256：`28a23710354b1218ca93c1e5cb79d6cf461f900289364f72c2d1c25fd51284de`。
+| 格式 | 下载大小 | 分段 | 整包 SHA-256 |
+| --- | ---: | ---: | --- |
+| XZ/LZMA2 | 6,537,604,948 字节 | 13 | `41b98a235f1f685f67eb248bc44cf3a4a4a452bb576062dda3a59796a3111184` |
+| [旧版 ZIP](https://github.com/HolyCaonima/Ra3_recomp_verify_server/releases/tag/resources-1.12-28a23710) | 7,312,732,708 字节 | 4 | `28a23710354b1218ca93c1e5cb79d6cf461f900289364f72c2d1c25fd51284de` |
 
-清单 `schema: 1`，包含 `version`、`size`、`sha256` 和按顺序的 `parts`（HTTPS `url`、`size`、`sha256`）。
-资源包作为 Release 附件分段存放，每段小于 2 GiB；不把大文件提交到 Git 历史。
-更新时先发布并核验所有附件，再更新对应静态清单；保持旧 Release 文件不变。
+新包展开后共 9,466,938,956 字节。安装时请为压缩包和展开后的资源预留空间。启动器会校验各段及整包的 SHA-256，下载中断后可复用已校验分段。本地安装可直接选择完整的 `.data` 文件。
+
+在线清单的顶层字段供旧启动器读取，新启动器读取 `formats["tar.xz"]`。两个清单均包含资源版本、总字节数、整包 SHA-256 和按顺序排列的分段地址、大小与 SHA-256。发布时先核验 Release 附件，再更新本清单。资源更新与 `verify.json` 的版本准入设置独立。
+
 原始游戏资源保留其原始归属与许可，启动器开源许可不适用于这些素材。
