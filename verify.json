@@ -8,7 +8,7 @@
       "message" : "此版本暫停進入遊戲，請重新驗證。"
     },
     "0.2.1" : {
-      "enabled" : false,
+      "enabled" : true,
       "message" : "此版本尚未开放，请稍后重试。"
     }
   }
