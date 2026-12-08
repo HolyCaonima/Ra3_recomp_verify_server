@@ -4,7 +4,7 @@
   "schema" : 1,
   "versions" : {
     "0.1.0" : {
-      "enabled" : true,
+      "enabled" : false,
       "message" : "此版本暫停進入遊戲，請重新驗證。"
     },
     "0.2.1" : {
