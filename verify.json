@@ -28,7 +28,7 @@
       "message" : "此版本尚未开放，请稍后重试。"
     },
     "0.4.3" : {
-      "enabled" : false,
+      "enabled" : true,
       "message" : "此版本尚未开放，请稍后重试。"
     }
   }
