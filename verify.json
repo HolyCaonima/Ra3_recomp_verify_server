@@ -9,26 +9,26 @@
     },
     "0.2.1" : {
       "enabled" : false,
-      "message" : "此版本尚未开放，请稍后重试。"
+      "message" : "此版本已经暂停支持，加群获取新版本。"
     },
     "0.2.5" : {
       "enabled" : false,
-      "message" : "此版本尚未开放，请稍后重试。"
+      "message" : "此版本已经暂停支持，加群获取新版本。"
     },
     "0.3.1" : {
-      "enabled" : true,
-      "message" : "此版本尚未开放，请稍后重试。"
+      "enabled" : false,
+      "message" : "此版本已经暂停支持，加群获取新版本。"
     },
     "0.3.5" : {
-      "enabled" : true,
-      "message" : "此版本尚未开放，请稍后重试。"
+      "enabled" : false,
+      "message" : "此版本已经暂停支持，加群获取新版本。"
     },
     "0.4.0" : {
       "enabled" : true,
-      "message" : "此版本尚未开放，请稍后重试。"
+      "message" : "此版本已经暂停支持，加群获取新版本。"
     },
     "0.4.3" : {
-      "enabled" : true,
+      "enabled" : false,
       "message" : "此版本尚未开放，请稍后重试。"
     }
   }
